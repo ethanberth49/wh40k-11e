@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Imperium - Blazing Hearts" id="86f812dd-835b-5569-8d8d-07d73b654826" authorName="Base Space Marines (Acebaur) + ajouts Blazing Hearts" battleScribeVersion="2.03" gameSystemId="59d3-91f5-3b00-38a9" gameSystemRevision="1" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Imperium - Blazing Hearts" id="86f812dd-835b-5569-8d8d-07d73b654826" authorName="Base Space Marines (Acebaur) + ajouts Blazing Hearts" battleScribeVersion="2.03" gameSystemId="59d3-91f5-3b00-38a9" gameSystemRevision="1" library="false" revision="2" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Imperium - Agents of the Imperium" id="c047-b43d-ba0f-5f32" importRootEntries="true" targetId="b9b0-d2dd-c322-8cc5" type="catalogue"/>
     <catalogueLink name="Library - Titans" id="896f-5094-b2f2-8aa8" importRootEntries="true" targetId="4154-5cd5-f973-64a0" type="catalogue"/>
@@ -3026,9 +3026,11 @@
     <entryLink name="Venerable Battle-Brother [Crucible]" id="c00a-db7e-48c3-db7f" hidden="false" import="true" targetId="3fe2-9d72-8251-adb4" type="selectionEntry"/>
     <entryLink name="Cinereus Ardor" id="0430da9f-4230-57c9-a75b-db22c3eb4b9a" hidden="false" import="true" targetId="8ffff972-dacf-5338-a139-5bae0dd5396b" type="selectionEntry"/>
     <entryLink name="Agnitius" id="12840529-e965-5146-9c1d-799cc4bf29df" hidden="false" import="true" targetId="0600bff7-9c1f-5556-98cb-5aac9dc8494e" type="selectionEntry"/>
-    <entryLink name="Bibliothécaire en armure Terminator" id="9b86390d-2fc9-5aaf-89bd-667bfed1d966" hidden="false" import="true" targetId="2af113e5-9194-549c-9025-8d7eb8c3934a" type="selectionEntry"/>
+    <entryLink name="Blazing Sorcerer" id="9b86390d-2fc9-5aaf-89bd-667bfed1d966" hidden="false" import="true" targetId="2af113e5-9194-549c-9025-8d7eb8c3934a" type="selectionEntry"/>
     <entryLink name="Héraut de la flamme" id="83fb0acb-fba3-58fb-827b-1f336f313220" hidden="false" import="true" targetId="f9fe11c6-6cce-5d3a-a1ac-f13940917031" type="selectionEntry"/>
     <entryLink name="Blazing Knights" id="35a0b6e5-2fdc-5863-b0ce-0947c60b75da" hidden="false" import="true" targetId="5b65fd22-d9ec-5e9b-a8e1-25cdd310f2f8" type="selectionEntry"/>
+    <entryLink name="Gardien des cendres" id="a6f8ea12-2cf6-582f-948c-73a5b51ce217" hidden="false" import="true" targetId="1a4cee55-7dd9-517f-889f-7584ad41f875" type="selectionEntry"/>
+    <entryLink name="Instigateur du brasier" id="f682a2d4-b187-517a-a1ef-fea74753f976" hidden="false" import="true" targetId="ffd46ae3-ae8a-5a57-8f0f-e25202a24c0e" type="selectionEntry"/>
   </entryLinks>
   <infoLinks>
     <infoLink name="Oath of Moment" id="001d-723a-56e2-f202" hidden="false" targetId="3b76-4053-ece9-6e7d" type="rule"/>
@@ -44246,7 +44248,7 @@ the Hit roll.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Bibliothécaire en armure Terminator" id="2af113e5-9194-549c-9025-8d7eb8c3934a" hidden="false" import="true" type="model">
+    <selectionEntry name="Blazing Sorcerer" id="2af113e5-9194-549c-9025-8d7eb8c3934a" hidden="false" import="true" type="model">
       <categoryLinks>
         <categoryLink name="Character" id="8822a420-026b-5fb3-8dd0-469d5d10f3ff" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
         <categoryLink name="Infantry" id="dc9e100d-14c8-5286-9d62-e5e7971c0020" primary="false" targetId="cf47-a0d7-7207-29dc"/>
@@ -44257,7 +44259,7 @@ the Hit roll.</characteristic>
         <categoryLink name="Faction: Blazing Hearts" id="1ee43505-2d7e-5399-95a9-4b97062f95dd" primary="false" targetId="f687f86a-10d3-532a-9cfd-a84f90b80163"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="51b2-306e-1021-d207" value="85"/>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="90"/>
       </costs>
       <entryLinks>
         <entryLink name="Warlord" id="11a9682c-9a7c-5a42-9dc1-08ee48c3f266" collective="false" hidden="false" import="true" sortIndex="2" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
@@ -44268,7 +44270,7 @@ the Hit roll.</characteristic>
         <entryLink name="Enhancements" id="5baae7c9-e2ac-549f-835e-b6fcc38fe193" hidden="false" import="true" sortIndex="3" targetId="9e5d-de4c-c5d1-1d3e" type="selectionEntryGroup"/>
       </entryLinks>
       <profiles>
-        <profile name="Bibliothécaire en armure Terminator" id="f140d933-77e7-5f06-95a3-a48dd911cf2b" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+        <profile name="Blazing Sorcerer" id="f140d933-77e7-5f06-95a3-a48dd911cf2b" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
           <characteristics>
             <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
             <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
@@ -44285,7 +44287,7 @@ the Hit roll.</characteristic>
         </profile>
         <profile name="Note de fiche" id="d2054576-a809-5117-935c-68aadd20ccbf" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Pyromancien des Blazing Hearts. 1 modèle. Rôle dans la Flamme bleue : à 9 pouces, le modèle est épargné sur 5+ lors du jet de fin de tour.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Pyromancien des Blazing Hearts. 1 modèle. Rôle dans la flamme bleue : voir l&apos;aptitude Flamme maîtrisée. Peut diriger les unités qu&apos;un Librarian en armure Terminator peut diriger.</characteristic>
           </characteristics>
         </profile>
         <profile name="Leader" id="6e8d43be-cc30-5260-828d-5aeb9590013a" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -44349,6 +44351,11 @@ the Hit roll.</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">0</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Flamme maîtrisée (nom provisoire)" id="d4d88467-3367-5f28-b51a-1ddd4f73efba" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Quand une unité Blazing Hearts amie à 9&quot; ou moins de ce modèle est sous flamme bleue, lors de son jet de fin de tour, chaque modèle de cette unité est épargné sur 5+ (au lieu de 6).</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -44432,7 +44439,7 @@ the Hit roll.</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Precision, Lethal Hits</characteristic>
           </characteristics>
         </profile>
@@ -44443,13 +44450,18 @@ the Hit roll.</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">9</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">4</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
             <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Precision, Lethal Hits, Hazardous</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Chasseur de chefs (nom provisoire)" id="44cd19c3-f98b-56e5-85a5-c966aa0059c6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Les attaques de mêlée de ce modèle contre une unité CHARACTER gagnent +1 aux Dégâts.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry name="Blazing Knights" id="5b65fd22-d9ec-5e9b-a8e1-25cdd310f2f8" hidden="false" import="true" type="model">
+    <selectionEntry name="Blazing Knights" id="5b65fd22-d9ec-5e9b-a8e1-25cdd310f2f8" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="Infantry" id="1c45304a-beac-5005-8a69-4161dc57d57d" primary="true" targetId="cf47-a0d7-7207-29dc"/>
         <categoryLink name="Terminator" id="e9eda0f9-93f8-5b4c-80a4-e80b6e0a48c7" primary="false" targetId="740a-892c-8958-defa"/>
@@ -44461,24 +44473,14 @@ the Hit roll.</characteristic>
         <cost name="pts" typeId="51b2-306e-1021-d207" value="270"/>
       </costs>
       <profiles>
-        <profile name="Blazing Knights" id="aacb29ae-9323-5213-831c-b246c93263d0" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
-          <characteristics>
-            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
-            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
-            <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
-            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
-            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
-            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
-          </characteristics>
-        </profile>
         <profile name="Sauvegarde invulnérable" id="95b91fee-6127-54e1-9fcd-0d85a2919e7b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Sauvegarde invulnérable : 4+.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Note de fiche" id="98de8583-85c6-5e76-bb24-8d18eccbec23" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+        <profile name="Composition de l&apos;unité" id="98de8583-85c6-5e76-bb24-8d18eccbec23" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
           <characteristics>
-            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">5 modèles, sans chef d&apos;escouade. Profil identique. Chaque modèle choisit une heart weapon sword ou une heart weapon axe. Cette version affiche les deux options sans automatiser encore le choix individuel.</characteristic>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Unité de 5 modèles exactement, au profil identique, sans chef d&apos;escouade. Chaque modèle est équipé soit d&apos;une heart weapon sword, soit d&apos;une heart weapon axe. Peut être dirigée par le Blazing Sorcerer (à confirmer).</characteristic>
           </characteristics>
         </profile>
         <profile name="Tenir la ligne (nom provisoire)" id="97e90c76-5968-53aa-ab84-24b9ab4bee34" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
@@ -44491,18 +44493,433 @@ the Hit roll.</characteristic>
             <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Voir les règles du détachement : profils Hazardous au choix. Chaque modèle est équipé soit d&apos;une heart weapon sword, soit d&apos;une heart weapon axe.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Heart weapon sword" id="34357295-0249-56c5-9329-ec39447d1cee" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Blazing Knights" id="f9158648-4f74-5db8-aa14-88db4cf21be8" hidden="false">
+          <constraints>
+            <constraint id="673d90fa-5ce8-562e-9c33-76047ab28410" field="selections" scope="parent" shared="true" type="min" value="5"/>
+            <constraint id="2c84d4f6-9f10-5291-854b-10c38095a377" field="selections" scope="parent" shared="true" type="max" value="5"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry name="Blazing Knight (heart weapon sword)" id="4a17a27e-9175-5485-a938-2f781f7870d2" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="e7aecebd-f259-5b6d-93e0-16806280f7a8" field="selections" scope="parent" shared="true" type="max" value="5"/>
+              </constraints>
+              <profiles>
+                <profile name="Blazing Knight" id="00f5094b-503a-5f42-a902-ed1cb4a34ed0" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
+                    <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+                    <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+                    <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Heart weapon sword" id="7bc1bb3a-b808-5b8c-9322-ac3d07f8d7f9" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Heart weapon sword (Hazardous)" id="bb448ed3-78e8-5911-b17e-c7f7ae4da606" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1, Hazardous</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+            <selectionEntry name="Blazing Knight (heart weapon axe)" id="cd9858c8-ae32-58e6-9dc9-5d27de777848" hidden="false" import="true" type="model">
+              <constraints>
+                <constraint id="d281420e-f8b4-5ec9-a0f0-94d66bfa0e7e" field="selections" scope="parent" shared="true" type="max" value="5"/>
+              </constraints>
+              <profiles>
+                <profile name="Blazing Knight" id="7071a310-bc14-5486-8b45-e140c6676f2b" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+                  <characteristics>
+                    <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">5&quot;</characteristic>
+                    <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">6</characteristic>
+                    <characteristic name="SV" typeId="450-a17e-9d5e-29da">2+</characteristic>
+                    <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+                    <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+                    <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Heart weapon axe" id="01d2e8ec-07de-5519-bb8f-fafcf47d6b52" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
+                  </characteristics>
+                </profile>
+                <profile name="Heart weapon axe (Hazardous)" id="1044b22c-83ee-59dd-a51c-22ff5e2c34ab" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                  <characteristics>
+                    <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+                    <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
+                    <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
+                    <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
+                    <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
+                    <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
+                    <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits, Hazardous</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry name="Gardien des cendres" id="1a4cee55-7dd9-517f-889f-7584ad41f875" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Character" id="895952fe-ea44-5b75-abfd-35e5fab9b347" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Grenades" id="0d483125-3315-56ca-9c10-b5026e97f31f" primary="false" targetId="5a61-81ac-eb7c-a87e"/>
+        <categoryLink name="Imperium" id="f3f8f622-52ff-563b-8409-2d19899956b9" primary="false" targetId="aff3-d6a3-2a95-9dc"/>
+        <categoryLink name="Faction: Adeptus Astartes" id="e89b7a77-8808-5a39-a72a-6a2a58e3d55c" primary="false" targetId="6e7-40c-58d9-e402"/>
+        <categoryLink name="Tacticus" id="42a12785-61ea-535c-b11b-528e00b56d36" primary="false" targetId="5179-8ede-45e3-49a2"/>
+        <categoryLink name="Infantry" id="228c9073-f5a2-57e5-8de9-c96a38390bd5" primary="false" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Apothecary" id="fd04d7c2-9776-5a21-bee9-dfe389f8fc2c" hidden="false" primary="false" targetId="2170-4f11-9bf7-ae56"/>
+        <categoryLink name="Faction: Blazing Hearts" id="c6e678ce-85ef-5112-9b8d-fc4315865504" hidden="false" primary="false" targetId="f687f86a-10d3-532a-9cfd-a84f90b80163"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="323e8fec-1a8f-5890-9d9c-72ef7a1d0dff" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="3"/>
+        <constraint id="bcfcb473-08ae-5399-aed7-8f3bb06c54cc" field="75bb-ded1-c86d-bdf0" includeChildSelections="false" scope="self" shared="true" type="max" value="6"/>
+        <constraint id="96fcf478-db98-5348-b53b-a815a455c6fa" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="max" value="0"/>
+        <constraint id="7c7f776e-33de-55fe-b52a-eb32d475520d" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="65"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="a4be19cc-9786-5843-9cd2-d3918880b5c5" collective="false" hidden="false" import="true" sortIndex="2" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
+          <constraints>
+            <constraint id="2642a052-35dd-5158-8056-ebeaa4d8fed2" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Enhancements" id="ec11c888-a4f6-573e-9f1a-e6137fb8d8a4" hidden="false" import="true" sortIndex="3" targetId="9e5d-de4c-c5d1-1d3e" type="selectionEntryGroup"/>
+        <entryLink name="Crusade" id="3f52108e-0541-5028-b1b1-94c01001e422" hidden="false" import="true" sortIndex="1" targetId="9a99-f13c-a667-e698" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Leader" id="7bfedd3d-98da-5d7b-a63e-4a8fa3da86e1" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Oath of Moment" id="becdc0d9-a555-54e5-ab9d-6c6200b52d24" hidden="false" targetId="3b76-4053-ece9-6e7d" type="rule"/>
+      </infoLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <comment>Crusade modifiers</comment>
+          <modifiers>
+            <modifier field="96fcf478-db98-5348-b53b-a815a455c6fa" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7c7f776e-33de-55fe-b52a-eb32d475520d" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-ready)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="5"/>
+                    <condition childId="cac3-71d1-ea4b-795d" field="forces" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Blooded)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="5"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="15"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-hardened)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="15"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="30"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Heroic)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="30"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="50"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Legendary)">
+              <conditions>
+                <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="bcfcb473-08ae-5399-aed7-8f3bb06c54cc" type="increment" value="1">
+              <conditions>
+                <condition childId="8dbe-9f09-d44d-07d6" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <profiles>
+        <profile name="Gardien des cendres" id="b23468f3-3933-521d-8107-892835885581" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">4</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">6+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Narthecium" id="70d7c2d1-4788-5901-8317-8de19afed9ef" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">While this model is leading a unit, in your Command phase, you can return 1 destroyed model (excluding Character models) to that unit.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Gene Seed Recovery" id="6c7edc21-aa67-5d0b-b3a3-b19b5036f5ca" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">When this model’s Bodyguard unit is destroyed, roll one D6: on a 2+, you gain 1CP.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="ed50e2ae-948b-5b40-be37-8209d22a1942" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+
+■ Assault Intercessor Squad
+■ Desolation Squad
+■ Devastator Squad
+■ Hellblaster Squad
+■ Infernus Squad
+■ Intercessor Squad
+■ Sternguard Veteran Squad
+■ Tactical Squad
+
+You can attach this model to one of the above units even if one Captain, Chapter Master or Lieutenant model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Soins de la flamme (nom provisoire)" id="0f088ad5-ea35-5c5d-b138-120effea872c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Quand une unité Blazing Hearts amie à 9&quot; ou moins de ce modèle est sous flamme bleue, à la fin du tour, ramenez un modèle détruit de cette unité (hors Character et Epic Hero) avec 1 PV.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Absolvor bolt pistol" id="f5f939b6-52e1-5eeb-9246-c90dd64860ec" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="9896-9419-16a1-92fc">18&quot;</characteristic>
+            <characteristic name="A" typeId="3bb-c35f-f54-fb08">1</characteristic>
+            <characteristic name="BS" typeId="94d-8a98-cf90-183e">3+</characteristic>
+            <characteristic name="S" typeId="2229-f494-25db-c5d3">5</characteristic>
+            <characteristic name="AP" typeId="9ead-8a10-520-de15">-2</characteristic>
+            <characteristic name="D" typeId="a354-c1c8-a745-f9e3">2</characteristic>
+            <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Close Quarters</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Fire dagger" id="48a3f433-bb51-5841-91f0-bd09c1d8c684" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">4</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Fire dagger (Hazardous)" id="a5185db6-a5e4-5efd-a4c1-5dcfcf8d3d32" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+          <characteristics>
+            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
+            <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
+            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">3+</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
+            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Hazardous</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry name="Instigateur du brasier" id="ffd46ae3-ae8a-5a57-8f0f-e25202a24c0e" hidden="false" import="true" type="model">
+      <categoryLinks>
+        <categoryLink name="Character" id="94222740-61bc-5de9-bd2f-34382ef9cfe5" primary="true" targetId="9cfd-1c32-585f-7d5c"/>
+        <categoryLink name="Infantry" id="0d2bb874-48d8-5a59-87b1-ddf4662be886" primary="false" targetId="cf47-a0d7-7207-29dc"/>
+        <categoryLink name="Tacticus" id="8616e446-6435-56fc-9be8-04e68116b072" primary="false" targetId="5179-8ede-45e3-49a2"/>
+        <categoryLink name="Imperium" id="1836254d-a82a-59cc-b32a-9b3de2dde176" primary="false" targetId="aff3-d6a3-2a95-9dc"/>
+        <categoryLink name="Faction: Adeptus Astartes" id="fba280ed-5bf3-5e10-b6e1-5340e82164df" primary="false" targetId="6e7-40c-58d9-e402"/>
+        <categoryLink name="Chaplain" id="5dc55724-581b-53a2-bbc0-d4ca7d76852d" primary="false" targetId="1fb1-3603-a4bd-485"/>
+        <categoryLink name="Faction: Blazing Hearts" id="a9aade6c-1c41-524e-963d-6c93af7b71c4" hidden="false" primary="false" targetId="f687f86a-10d3-532a-9cfd-a84f90b80163"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="35e8229f-b286-54dc-9f8b-cf1b27e36f0c" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="roster" shared="true" type="max" value="3"/>
+        <constraint id="73df9285-6c9b-5655-8d19-b84f7e8aa386" field="75bb-ded1-c86d-bdf0" includeChildSelections="false" scope="self" shared="true" type="max" value="6"/>
+        <constraint id="d8bb5e95-e071-516f-ab92-3fb022044631" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="max" value="0"/>
+        <constraint id="7b1e824d-54d9-5af7-b9a6-98f92749a393" field="716d-91b7-d55a-1022" includeChildSelections="true" scope="self" shared="true" type="min" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="51b2-306e-1021-d207" value="100"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Warlord" id="5b6d0484-287c-56d3-96aa-3e7bded573a5" collective="false" hidden="false" import="true" sortIndex="2" targetId="caa-f869-3cbd-b48e" type="selectionEntry">
+          <constraints>
+            <constraint id="70e91c26-564d-5ba0-9c09-cc9ad5147f73" field="selections" includeChildForces="false" includeChildSelections="false" percentValue="false" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+        </entryLink>
+        <entryLink name="Enhancements" id="6ba4d378-8970-5a62-913b-bcb4ead7e1a0" hidden="false" import="true" sortIndex="3" targetId="9e5d-de4c-c5d1-1d3e" type="selectionEntryGroup"/>
+        <entryLink name="Crusade" id="c31c771f-61d6-541d-bde0-37e10d8edc9e" hidden="false" import="true" sortIndex="1" targetId="9a99-f13c-a667-e698" type="selectionEntryGroup"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Leader" id="e32625b2-ca13-55d5-b44d-12e13ab5ad0d" targetId="b4dd-3e1f-41cb-218f" type="rule"/>
+        <infoLink name="Oath of Moment" id="d1a9c5fa-a33b-5e3b-b14e-bfd7a33d73b9" hidden="false" targetId="3b76-4053-ece9-6e7d" type="rule"/>
+      </infoLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <comment>Crusade modifiers</comment>
+          <modifiers>
+            <modifier field="d8bb5e95-e071-516f-ab92-3fb022044631" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="7b1e824d-54d9-5af7-b9a6-98f92749a393" type="increment" value="2">
+              <repeats>
+                <repeat childId="d1a5-4297-168b-11cd" field="selections" includeChildSelections="true" repeats="1" roundUp="false" scope="self" shared="true" value="1"/>
+              </repeats>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-ready)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="5"/>
+                    <condition childId="cac3-71d1-ea4b-795d" field="forces" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Blooded)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="5"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="15"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Battle-hardened)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="15"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="30"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Heroic)">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="30"/>
+                    <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="atMost" value="50"/>
+                  </conditions>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+            <modifier field="name" type="append" value="(Legendary)">
+              <conditions>
+                <condition childId="2dbf-4d49-5d74-85c9" field="selections" includeChildSelections="true" scope="self" shared="true" type="greaterThan" value="50"/>
+              </conditions>
+            </modifier>
+            <modifier field="73df9285-6c9b-5655-8d19-b84f7e8aa386" type="increment" value="1">
+              <conditions>
+                <condition childId="8dbe-9f09-d44d-07d6" field="selections" includeChildSelections="true" scope="self" shared="true" type="atLeast" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <profiles>
+        <profile name="Instigateur du brasier" id="5f080c6f-88ff-5eb8-ad3c-7cae28075f84" hidden="false" typeId="c547-1836-d8a-ff4f" typeName="Unit">
+          <characteristics>
+            <characteristic name="M" typeId="e703-ecb6-5ce7-aec1">6&quot;</characteristic>
+            <characteristic name="T" typeId="d29d-cf75-fc2d-34a4">5</characteristic>
+            <characteristic name="SV" typeId="450-a17e-9d5e-29da">3+</characteristic>
+            <characteristic name="W" typeId="750a-a2ec-90d3-21fe">4</characteristic>
+            <characteristic name="LD" typeId="58d2-b879-49c7-43bc">5+</characteristic>
+            <characteristic name="OC" typeId="bef7-942a-1a23-59f8">1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Leader" id="6faf2523-73e7-556d-8ca4-a6bfcb3f15bc" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">This model can be attached to the following units:
+
+■ Assault Intercessor Squad
+■ Bladeguard Veteran Squad
+■ Hellblaster Squad
+■ Infernus Squad
+■ Intercessor Squad
+■ Sternguard Veteran Squad
+■ Tactical Squad</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Sauvegarde invulnérable" id="c23ebf47-b114-5215-8b88-03db9fdbf820" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Sauvegarde invulnérable : 5+.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Tempormortis" id="d92979b2-c80e-5b85-9f13-413a927b0cb6" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Quand ce modèle dirige une unité, cette unité gagne Fights First.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Spiritual Leader" id="997e9325-e1a5-5d49-ae2c-856bceb85b1c" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">Une fois par bataille, au début d&apos;une phase, si une unité amie à 12&quot; ou moins de ce modèle est en choc de bataille, vous pouvez la sélectionner : elle n&apos;est plus en choc de bataille.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Flame on" id="4516e864-89b4-5ba8-bce6-24a89537f294" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">L&apos;unité que ce modèle dirige a une sauvegarde invulnérable de 5+ contre les attaques de mêlée.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Souffle du brasier (nom provisoire)" id="702ebacb-a7e4-58ad-bced-442f4ccc281b" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
+          <characteristics>
+            <characteristic name="Description" typeId="9b8f-694b-e5e-b573">À la fin de votre tour, si une unité Blazing Hearts amie à 9&quot; ou moins de ce modèle était sous flamme bleue, elle gagne +1 à son prochain jet de charge.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Executioner flame blade" id="526f8058-1479-5123-adaf-bc9469fc1de0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
             <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">5</characteristic>
+            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-1</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Cleave 1</characteristic>
           </characteristics>
         </profile>
-        <profile name="Heart weapon sword (Hazardous)" id="18a97c2a-6462-5a13-8a3f-52d1c7f86870" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+        <profile name="Executioner flame blade (Hazardous)" id="f9154083-1213-5450-8143-f0645536d301" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
           <characteristics>
             <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
             <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -44510,29 +44927,7 @@ the Hit roll.</characteristic>
             <characteristic name="S" typeId="ab33-d393-96ce-ccba">7</characteristic>
             <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
             <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1, Hazardous</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Heart weapon axe" id="22f5ac12-c9e2-5ce1-82fb-93bd019c83a4" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">6</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-2</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">2</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
-          </characteristics>
-        </profile>
-        <profile name="Heart weapon axe (Hazardous)" id="cc8f93d2-d33f-5113-a643-31fbb38e394a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
-          <characteristics>
-            <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
-            <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
-            <characteristic name="WS" typeId="95d1-95f-45b4-11d6">2+</characteristic>
-            <characteristic name="S" typeId="ab33-d393-96ce-ccba">8</characteristic>
-            <characteristic name="AP" typeId="41a0-1301-112a-e2f2">-3</characteristic>
-            <characteristic name="D" typeId="3254-9fe6-d824-513e">3</characteristic>
-            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits, Hazardous</characteristic>
+            <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Cleave 1, Hazardous</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -46426,7 +46821,7 @@ other Chapter.</characteristic>
           <profiles>
             <profile name="Force Disposition" id="7d6bbabe-b43c-58d2-b76e-5279269adddb" hidden="false" typeId="9cc3-6d83-4dd3-9b64" typeName="Abilities">
               <characteristics>
-                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">À DÉFINIR</characteristic>
+                <characteristic name="Description" typeId="9b8f-694b-e5e-b573">PURGE THE FOE, TAKE AND HOLD</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -46446,9 +46841,6 @@ Fin du tour : lancez un D6 pour chaque modèle de l&apos;unité choisie. Sur 1 o
 - les modèles de l&apos;unité ont Feel No Pain 5+ ;
 - les armes de mêlée de l&apos;unité gagnent [LANCE].
 Fin du tour : lancez un D6 pour chaque modèle de l&apos;unité. Sur 1-5, ce modèle subit 1 blessure mortelle ; sur 6, rien.
-- Bibliothécaire ami à 9&quot; ou moins de l&apos;unité : le modèle est épargné sur 5+.
-- Apothicaire ami à 9&quot; ou moins : ramenez un modèle détruit de l&apos;unité (hors Character et Epic Hero) avec 1 PV.
-- Chapelain ami à 9&quot; ou moins : l&apos;unité gagne +1 à son prochain jet de charge.
 Les seuils des deux flammes s&apos;excluent : au-dessus de la moitié de sa force, une unité utilise la flamme ardente ; à la moitié ou en dessous, elle utilise la flamme bleue.</description>
             </rule>
             <rule name="Armes-cœur" id="2119e1f0-2952-5524-9580-616d85da6ec2" hidden="false">
@@ -46457,10 +46849,10 @@ Les seuils des deux flammes s&apos;excluent : au-dessus de la moitié de sa forc
             <rule name="Cœur-Arme (à rédiger)" id="837d3d02-1c4e-5f1a-ac37-767c98a71204" hidden="false">
               <description>Règle de montée en puissance des armes au fil de la bataille : le texte n&apos;est pas encore écrit.</description>
             </rule>
-            <rule name="Stratagème - Dernier brasier (2 PC)" id="35d53fe8-4e20-5f63-b20d-7178fab5ae47" hidden="false">
-              <description>QUAND : phase de combat, après qu&apos;une unité Blazing Hearts a été choisie pour combattre, avant qu&apos;elle n&apos;attaque.
-CIBLE : cette unité, si elle est sous flamme bleue.
-EFFET : jusqu&apos;à la fin de la phase, les armes de mêlée de cette unité gagnent +1 en Force et +1 aux Dégâts.</description>
+            <rule name="Stratagème - Sursaut de la flamme (1 PC)" id="35d53fe8-4e20-5f63-b20d-7178fab5ae47" hidden="false">
+              <description>QUAND : début de votre phase de commandement.
+CIBLE : une de vos unités Blazing Hearts qui a bénéficié de Flamme ardente ou de Flamme bleue pendant votre dernier tour.
+EFFET : si cette unité est de nouveau choisie pour Flamme ardente ou Flamme bleue ce tour-ci, les jets de dés de fin de tour de la flamme (ceux qui déterminent les blessures mortelles) peuvent être relancés à la fin de la phase de combat.</description>
             </rule>
             <rule name="Stratagème - Cendres de la mémoire (1 PC, nom provisoire)" id="b0cf7135-0f30-512c-888b-2ed446ffc925" hidden="false">
               <description>QUAND : fin de la phase de combat adverse.
