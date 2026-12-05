@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Imperium - Blazing Hearts" id="86f812dd-835b-5569-8d8d-07d73b654826" authorName="Base Space Marines (Acebaur) + ajouts Blazing Hearts" battleScribeVersion="2.03" gameSystemId="59d3-91f5-3b00-38a9" gameSystemRevision="1" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Imperium - Blazing Hearts" id="86f812dd-835b-5569-8d8d-07d73b654826" authorName="Base Space Marines (Acebaur) + ajouts Blazing Hearts" battleScribeVersion="2.03" gameSystemId="59d3-91f5-3b00-38a9" gameSystemRevision="1" library="false" revision="4" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Imperium - Agents of the Imperium" id="c047-b43d-ba0f-5f32" importRootEntries="true" targetId="b9b0-d2dd-c322-8cc5" type="catalogue"/>
     <catalogueLink name="Library - Titans" id="896f-5094-b2f2-8aa8" importRootEntries="true" targetId="4154-5cd5-f973-64a0" type="catalogue"/>
@@ -44135,7 +44135,7 @@ the Hit roll.</characteristic>
             <constraint id="6f7b945c-e9d3-5d87-807c-0fd64357d5e9" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Lame Incandescente (Sweep)" id="cc3a75d1-3e98-50bf-8199-8aadd8018b7d" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Lame Incandescente - Sweep" id="cc3a75d1-3e98-50bf-8199-8aadd8018b7d" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
@@ -44146,7 +44146,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 1, Sustained Hits 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="Lame Incandescente (Sweep Hazardous)" id="0335459d-ff54-5ad6-a8c3-335ddcf0cbd1" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Lame Incandescente - Sweep Hazardous" id="0335459d-ff54-5ad6-a8c3-335ddcf0cbd1" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">8</characteristic>
@@ -44157,7 +44157,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 1, Sustained Hits 1, Hazardous</characteristic>
               </characteristics>
             </profile>
-            <profile name="Lame Incandescente (Strike)" id="e5a98693-e97f-5dcb-b4b9-ad21024adb6a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Lame Incandescente - Strike" id="e5a98693-e97f-5dcb-b4b9-ad21024adb6a" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
@@ -44168,7 +44168,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
               </characteristics>
             </profile>
-            <profile name="Lame Incandescente (Strike Hazardous)" id="d4c5f219-4b78-50e3-a8c5-12871fe5f0b8" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Lame Incandescente - Strike Hazardous" id="d4c5f219-4b78-50e3-a8c5-12871fe5f0b8" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">5</characteristic>
@@ -44250,7 +44250,7 @@ the Hit roll.</characteristic>
             <constraint id="2294b5b8-3c1e-5378-befd-c1a5c85131e8" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Rodan (great-sword)" id="32cb098b-d11c-5456-9b1a-562a7684746e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Rodan - Standard" id="32cb098b-d11c-5456-9b1a-562a7684746e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">7</characteristic>
@@ -44261,7 +44261,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="Rodan (Hazardous)" id="d43777bd-8b7d-5bc5-adc6-8b2ec9c7da9f" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Rodan - Hazardous" id="d43777bd-8b7d-5bc5-adc6-8b2ec9c7da9f" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">7</characteristic>
@@ -44361,7 +44361,7 @@ the Hit roll.</characteristic>
             <constraint id="c658cdb5-a5bf-5eb7-8770-b1ec5c040986" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Fire staff" id="ff9ea6e8-989a-58ff-8b20-72e9bfda3a40" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="➤ Fire staff - Standard" id="ff9ea6e8-989a-58ff-8b20-72e9bfda3a40" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
@@ -44372,7 +44372,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="7f1b-8591-2fcf-d01c">Psychic, Torrent, Blast 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="Fire staff (Hazardous)" id="ad506c8b-defd-5d55-acfa-53c9a821e0a5" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
+            <profile name="➤ Fire staff - Hazardous" id="ad506c8b-defd-5d55-acfa-53c9a821e0a5" hidden="false" typeId="f77d-b953-8fa4-b762" typeName="Ranged Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="9896-9419-16a1-92fc">12&quot;</characteristic>
                 <characteristic name="A" typeId="3bb-c35f-f54-fb08">4</characteristic>
@@ -44469,7 +44469,7 @@ the Hit roll.</characteristic>
             <constraint id="fa7f2aef-0530-5852-b37c-9c24d526587d" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Blazing sword (Sweep)" id="6b87772a-44c1-54aa-9c64-8cd961c0b446" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Blazing sword - Sweep" id="6b87772a-44c1-54aa-9c64-8cd961c0b446" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
@@ -44480,7 +44480,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="Blazing sword (Sweep Hazardous)" id="4bebe3fb-720e-5021-a135-e05eb09fe3da" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Blazing sword - Sweep Hazardous" id="4bebe3fb-720e-5021-a135-e05eb09fe3da" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">10</characteristic>
@@ -44491,7 +44491,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Cleave 1, Hazardous</characteristic>
               </characteristics>
             </profile>
-            <profile name="Blazing sword (Strike)" id="14dab71e-0c73-5e5f-95d3-530fb672495e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Blazing sword - Strike" id="14dab71e-0c73-5e5f-95d3-530fb672495e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
@@ -44502,7 +44502,7 @@ the Hit roll.</characteristic>
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Precision, Lethal Hits</characteristic>
               </characteristics>
             </profile>
-            <profile name="Blazing sword (Strike Hazardous)" id="f3455331-dafd-5672-a33f-767e05364d0e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Blazing sword - Strike Hazardous" id="f3455331-dafd-5672-a33f-767e05364d0e" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">6</characteristic>
@@ -44557,7 +44557,7 @@ the Hit roll.</characteristic>
             <constraint id="2c84d4f6-9f10-5291-854b-10c38095a377" field="selections" scope="parent" shared="true" type="max" value="5"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry name="Blazing Knight (heart weapon sword)" id="4a17a27e-9175-5485-a938-2f781f7870d2" hidden="false" import="true" type="model">
+            <selectionEntry name="Blazing Knight - sword" id="4a17a27e-9175-5485-a938-2f781f7870d2" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="e7aecebd-f259-5b6d-93e0-16806280f7a8" field="selections" scope="parent" shared="true" type="max" value="5"/>
               </constraints>
@@ -44580,7 +44580,7 @@ the Hit roll.</characteristic>
                     <constraint id="4edfaaca-0970-55ab-8f5e-462a1e775ed0" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <profiles>
-                    <profile name="Heart weapon sword" id="7bc1bb3a-b808-5b8c-9322-ac3d07f8d7f9" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                    <profile name="➤ Heart weapon sword - Standard" id="7bc1bb3a-b808-5b8c-9322-ac3d07f8d7f9" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                         <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -44591,7 +44591,7 @@ the Hit roll.</characteristic>
                         <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Sustained Hits 1</characteristic>
                       </characteristics>
                     </profile>
-                    <profile name="Heart weapon sword (Hazardous)" id="bb448ed3-78e8-5911-b17e-c7f7ae4da606" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                    <profile name="➤ Heart weapon sword - Hazardous" id="bb448ed3-78e8-5911-b17e-c7f7ae4da606" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                         <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -44606,7 +44606,7 @@ the Hit roll.</characteristic>
                 </selectionEntry>
               </selectionEntries>
             </selectionEntry>
-            <selectionEntry name="Blazing Knight (heart weapon axe)" id="cd9858c8-ae32-58e6-9dc9-5d27de777848" hidden="false" import="true" type="model">
+            <selectionEntry name="Blazing Knight - axe" id="cd9858c8-ae32-58e6-9dc9-5d27de777848" hidden="false" import="true" type="model">
               <constraints>
                 <constraint id="d281420e-f8b4-5ec9-a0f0-94d66bfa0e7e" field="selections" scope="parent" shared="true" type="max" value="5"/>
               </constraints>
@@ -44629,7 +44629,7 @@ the Hit roll.</characteristic>
                     <constraint id="284a2c84-20c0-5db5-b87c-6c6f8a3eb98a" field="selections" scope="parent" shared="true" type="max" value="1"/>
                   </constraints>
                   <profiles>
-                    <profile name="Heart weapon axe" id="01d2e8ec-07de-5519-bb8f-fafcf47d6b52" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                    <profile name="➤ Heart weapon axe - Standard" id="01d2e8ec-07de-5519-bb8f-fafcf47d6b52" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                         <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
@@ -44640,7 +44640,7 @@ the Hit roll.</characteristic>
                         <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Lethal Hits</characteristic>
                       </characteristics>
                     </profile>
-                    <profile name="Heart weapon axe (Hazardous)" id="1044b22c-83ee-59dd-a51c-22ff5e2c34ab" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+                    <profile name="➤ Heart weapon axe - Hazardous" id="1044b22c-83ee-59dd-a51c-22ff5e2c34ab" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
                       <characteristics>
                         <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                         <characteristic name="A" typeId="2337-daa1-6682-b110">3</characteristic>
@@ -44828,7 +44828,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
             <constraint id="bf8265e6-ca27-557a-92cf-933e90ca244c" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Fire dagger" id="48a3f433-bb51-5841-91f0-bd09c1d8c684" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Fire dagger - Standard" id="48a3f433-bb51-5841-91f0-bd09c1d8c684" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
@@ -44839,7 +44839,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="Fire dagger (Hazardous)" id="a5185db6-a5e4-5efd-a4c1-5dcfcf8d3d32" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Fire dagger - Hazardous" id="a5185db6-a5e4-5efd-a4c1-5dcfcf8d3d32" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">2</characteristic>
@@ -45010,7 +45010,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
             <constraint id="f6030c89-583f-5564-b363-5af99f34de21" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Executioner flame blade" id="526f8058-1479-5123-adaf-bc9469fc1de0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Executioner flame blade - Standard" id="526f8058-1479-5123-adaf-bc9469fc1de0" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
@@ -45021,7 +45021,7 @@ You can attach this model to one of the above units even if one Captain, Chapte
                 <characteristic name="Keywords" typeId="893f-9000-ccf7-648e">Devastating Wounds, Cleave 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="Executioner flame blade (Hazardous)" id="f9154083-1213-5450-8143-f0645536d301" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
+            <profile name="➤ Executioner flame blade - Hazardous" id="f9154083-1213-5450-8143-f0645536d301" hidden="false" typeId="8a40-4aaa-c780-9046" typeName="Melee Weapons">
               <characteristics>
                 <characteristic name="Range" typeId="914c-b413-91e3-a132">Melee</characteristic>
                 <characteristic name="A" typeId="2337-daa1-6682-b110">4</characteristic>
